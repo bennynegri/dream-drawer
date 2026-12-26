@@ -3,6 +3,6 @@
 // The publishable key is designed for browser use. Never put a secret or
 // service-role key in this file.
 window.DD_CONFIG = {
-  supabaseUrl: "",
-  supabasePublishableKey: ""
+  supabaseUrl: "https://ztolqiwkwzfknsppgpej.supabase.co",
+  supabasePublishableKey: "sb_publishable_tdzoksBEQs3ScbwOJFacgQ_YlhmlrqN"
 };
