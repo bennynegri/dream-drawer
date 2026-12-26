@@ -1,0 +1,14 @@
+{
+  "packageId": "com.dreamdrawer.app",
+  "host": "YOUR_PRODUCTION_HOST",
+  "name": "Dream Drawer",
+  "launcherName": "Dream Drawer",
+  "display": "standalone",
+  "themeColor": "#d71945",
+  "themeColorDark": "#981638",
+  "navigationColor": "#fff9f7",
+  "backgroundColor": "#fff9f7",
+  "startUrl": "/",
+  "iconUrl": "https://YOUR_PRODUCTION_HOST/assets/icon-512.png",
+  "maskableIconUrl": "https://YOUR_PRODUCTION_HOST/assets/icon-maskable-512.png"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "Dream Drawer",
+  "short_name": "Dream Drawer",
+  "description": "Turn your dream moodboard into intentional savings goals.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fff9f7",
+  "theme_color": "#d71945",
+  "categories": ["finance", "lifestyle", "shopping"],
+  "icons": [
+    {"src":"assets/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"assets/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"assets/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

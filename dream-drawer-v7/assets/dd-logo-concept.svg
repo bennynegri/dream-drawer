@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Dream Drawer double-D logo concept</title>
+  <desc id="desc">A bold cherry double-D monogram on a warm pink background.</desc>
+  <rect width="1024" height="1024" rx="230" fill="#F6B6CC"/>
+  <g fill="#9F1239" font-family="Georgia, 'Times New Roman', serif" font-size="570" font-style="italic" font-weight="700">
+    <text x="177" y="700">D</text>
+    <text x="407" y="700">D</text>
+  </g>
+</svg>

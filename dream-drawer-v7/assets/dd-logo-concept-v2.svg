@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Dream Drawer logo</title>
+  <desc id="desc">A clear cherry DD monogram and small Dream Drawer wordmark on pink.</desc>
+  <rect width="1024" height="1024" rx="230" fill="#F6B6CC"/>
+  <g fill="#981638" text-anchor="middle">
+    <text x="512" y="610" font-family="Georgia, 'Times New Roman', serif" font-size="500" font-style="italic" font-weight="700" letter-spacing="10">DD</text>
+    <rect x="397" y="666" width="230" height="11" rx="5.5"/>
+    <rect x="477" y="647" width="70" height="11" rx="5.5" fill="#F6B6CC"/>
+    <text x="512" y="760" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="13">DREAM DRAWER</text>
+  </g>
+</svg>
